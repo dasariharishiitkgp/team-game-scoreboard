@@ -1,0 +1,8 @@
+{
+  "name": "team-game-scoreboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A big-screen scoreboard for office and school team games",
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Game Scoreboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1 id="title"></h1><p id="tagline"></p></div>
+  <nav>
+    <button id="undo">Undo</button>
+    <button id="sound">Sound on</button>
+    <button id="full">Full screen</button>
+    <button id="setup">Setup</button>
+    <button id="clear">Clear scores</button>
+    <button id="winner" class="main">Show winner</button>
+  </nav>
+</header>
+<div id="tabs" role="group" aria-label="Rounds"></div>
+<main>
+  <aside>
+    <section id="clockCard">
+      <p id="note"></p>
+      <div id="clock" role="timer"></div>
+      <div class="pair"><button id="start" class="main">Start</button><button id="reset">Reset</button></div>
+    </section>
+    <section id="controls"></section>
+    <p id="help"></p>
+  </aside>
+  <ol id="board" aria-label="Leaderboard"></ol>
+</main>
+<p id="toast" role="status"></p>
+
+<dialog id="winDialog"><p id="winLabel"></p><h2 id="winName"></h2><p id="winScore"></p>
+  <form method="dialog"><button class="main">Back to the board</button></form></dialog>
+
+<dialog id="clearDialog"><h2>Clear all scores?</h2><p>Team names and rounds stay. This cannot be undone.</p>
+  <form method="dialog" class="pair"><button>Keep scores</button><button class="danger" value="yes">Clear scores</button></form></dialog>
+
+<dialog id="setupDialog"><h2>Setup</h2>
+  <label>Start from<select id="preset"></select></label>
+  <label>Teams, one per line<textarea id="teams" rows="6"></textarea></label>
+  <details><summary>Edit rounds and points</summary>
+    <label>Rounds (JSON, explained in the README)<textarea id="json" rows="12" spellcheck="false"></textarea></label></details>
+  <p id="errors" role="alert"></p>
+  <p>Starting a game clears the current scores.</p>
+  <div class="pair"><button id="cancel">Cancel</button><button id="save" class="main">Start this game</button></div></dialog>
+
+<script src="games.js"></script>
+<script src="scoring.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
