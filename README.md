@@ -3,7 +3,7 @@
 A big-screen scoreboard for team games at the office, school or a party.
 Click to score, run the countdown, and watch the leaderboard move.
 
-![Scoreboard during a paper plane game](docs/screenshot.png)
+![Scoreboard during a paper plane game](screenshot.png)
 
 It started as a scoreboard for office games: a ball toss and a paper plane contest.
 This version works for any game with teams, rounds and points.
